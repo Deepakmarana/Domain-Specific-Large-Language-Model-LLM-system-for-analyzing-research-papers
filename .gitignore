@@ -1,0 +1,12 @@
+.venv/
+.cache/
+.pytest_cache/
+pytest-cache-files-*/
+__pycache__/
+*.py[cod]
+
+build/
+dist/
+research-llm-0.1.0/
+research_llm.egg-info/
+outputs/build/

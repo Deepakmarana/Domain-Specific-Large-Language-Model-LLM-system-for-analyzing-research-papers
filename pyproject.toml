@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=65.5.0", "wheel>=0.43"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-llm"
+version = "0.1.0"
+description = "Domain-specific research analytics pipeline using transfer learning, PEFT, RLHF, and quantization."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "accelerate>=0.27.0",
+  "datasets>=2.17.0",
+  "evaluate>=0.4.0",
+  "huggingface-hub>=0.21.0",
+  "numpy>=1.24.0",
+  "pandas>=2.1.0",
+  "peft>=0.9.0",
+  "plotly>=5.20.0",
+  "protobuf>=3.20.0",
+  "PyPDF2>=3.0.0",
+  "python-dotenv>=1.0.0",
+  "rouge-score>=0.1.2",
+  "scikit-learn>=1.4.0",
+  "sentencepiece>=0.1.99",
+  "streamlit>=1.33.0",
+  "tokenizers>=0.15.0",
+  "torch>=2.1.0",
+  "torchvision>=0.16.0",
+  "tqdm>=4.66.0",
+  "transformers>=4.38.0",
+  "wandb>=0.16.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "pytest-cov>=4.1.0",
+]
+
+[project.scripts]
+research-llm = "main:main"
+research-llm-analysis = "analysis:main"
+research-llm-rlhf = "run_rlhf:main"
+
+[tool.setuptools]
+py-modules = [
+  "analysis",
+  "app",
+  "config",
+  "elmo_embedder",
+  "main",
+  "peft_comparison",
+  "prompts",
+  "rlhf",
+  "run_rlhf",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["data", "evaluation", "models", "notebooks", "scripts", "techniques"]
+exclude = ["research_llm*", "outputs*", "tests*", ".cache*"]

@@ -1,0 +1,43 @@
+# ══════════════════════════════════════════════════════════════
+#  Research Analytics LLM System — Python Dependencies
+#  Install:  pip install -r requirements.txt
+# ══════════════════════════════════════════════════════════════
+
+# ── Core ML ────────────────────────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+
+# ── Transformers stack ─────────────────────────────────────────
+transformers>=4.38.0        # BERT, T5, Flan-T5, GPT-2
+peft>=0.9.0                 # LoRA / Prefix Tuning helpers
+accelerate>=0.27.0          # mixed precision, multi-GPU
+tokenizers>=0.15.0
+
+# ── T5 / Flan-T5 tokeniser requirements ───────────────────────
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# ── Data loading ───────────────────────────────────────────────
+datasets>=2.17.0
+evaluate>=0.4.0
+huggingface-hub>=0.21.0
+
+# ── Evaluation (optional cross-check) ─────────────────────────
+rouge-score>=0.1.2          # cross-validates our from-scratch ROUGE-L
+scikit-learn>=1.4.0         # confusion matrix visualisation
+
+# ── General utilities ─────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.1.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0        # reads .env file
+
+# ── Experiment tracking (optional) ────────────────────────────
+wandb>=0.16.0
+streamlit>=1.33.0
+plotly>=5.20.0
+PyPDF2>=3.0.0
+
+# ── Testing ────────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-cov>=4.1.0
