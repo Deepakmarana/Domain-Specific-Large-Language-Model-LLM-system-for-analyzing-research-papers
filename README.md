@@ -22,7 +22,7 @@ This system is designed to work efficiently even in **low-resource environments*
 
 ## 🧠 System Architecture
 
-```id="arch1"
+```text
 Input (PDF / Text)
         │
         ▼
@@ -41,8 +41,6 @@ Evaluation Metrics
         ▼
 Output (Summary, Claims, QA, Classification)
 ```
-
-👉 Based on your report system design 
 
 ---
 
@@ -66,7 +64,7 @@ Output (Summary, Claims, QA, Classification)
 
 ## 🤖 Models Used
 
-* **BERT + LoRA** → Section classification
+* **BERT-base-uncased + LoRA** → Section classification
 * **T5-small + Prefix Tuning** → Summarization
 * **FLAN-T5** → Question answering
 * **Rule-based + Few-shot** → Claim detection
@@ -75,7 +73,7 @@ Output (Summary, Claims, QA, Classification)
 
 ## 📁 Project Structure
 
-```id="struct1"
+```text
 research_llm/
 │
 ├── models/              # Core ML models
@@ -116,7 +114,9 @@ research_llm/
 
 ---
 
-## 📈 Results
+## 📈 Reported experimental results
+
+These are previously reported experimental values, not independently reproduced benchmarks. The 100% validation accuracy should not be interpreted as held-out test accuracy; dataset size and split details are needed.
 
 * Classification Accuracy: **100% (validation)**
 * ROUGE-L Score: **0.1652**
@@ -124,15 +124,13 @@ research_llm/
 * Memory Reduction: **58.4%**
 * Compression Ratio: **2.4x**
 
-👉 Results derived from your implementation 
-
 ---
 
 ## ▶️ Installation
 
-```id="inst1"
-git clone https://github.com/Deepakmarana/research_llm.git
-cd research_llm
+```text
+git clone https://github.com/Deepakmarana/Domain-Specific-Large-Language-Model-LLM-system-for-analyzing-research-papers.git
+cd Domain-Specific-Large-Language-Model-LLM-system-for-analyzing-research-papers
 
 python -m venv .venv
 .venv\Scripts\activate
@@ -146,19 +144,19 @@ pip install -r requirements.txt
 
 ### Run full pipeline
 
-```id="run1"
+```text
 python main.py
 ```
 
 ### Run Streamlit app
 
-```id="run2"
+```text
 streamlit run app.py
 ```
 
 ### Run RLHF
 
-```id="run3"
+```text
 python run_rlhf.py
 ```
 
@@ -193,4 +191,4 @@ The system supports:
 
 ## 📜 License
 
-This project is developed for academic and research purposes.
+This project is developed for academic and research purposes. This statement does not grant a software license.
